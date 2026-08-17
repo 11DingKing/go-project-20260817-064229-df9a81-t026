@@ -1,0 +1,30 @@
+{
+  "input_file": "examples/sample-data.csv",
+  "output_dir": "output",
+  "state_dir": "output/state",
+  "scenario": {
+    "target_penetration": 0.55,
+    "energy_elasticity": 0.12,
+    "investment_usd": 5000000000,
+    "start_year": 2023,
+    "end_year": 2030,
+    "seed": 42,
+    "monte_carlo_runs": 1000,
+    "energy_price_growth": 0.03
+  },
+  "cleaning": {
+    "missing_threshold": 0.5,
+    "bounds": {
+      "total_reg":     {"min": 0, "max": 60000000},
+      "bev_reg":       {"min": 0, "max": 60000000},
+      "phev_reg":      {"min": 0, "max": 60000000},
+      "domestic_prod": {"min": 0, "max": 60000000},
+      "energy_price":  {"min": 0, "max": 5},
+      "employment":    {"min": 0, "max": 20000000}
+    }
+  },
+  "params": {
+    "currency": "USD",
+    "unit": "count"
+  }
+}
